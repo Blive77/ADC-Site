@@ -54,6 +54,14 @@ O site é publicado no GitHub Pages pelo GitHub Actions:
 - em cada **pull request**, o fluxo *Verificar o site* constrói o site e confirma que não há erros;
 - quando o **`main`** recebe uma versão nova, o fluxo *Publicar o site* constrói-o e publica-o.
 
+## Versões
+
+| Versão | O que trouxe |
+|---|---|
+| **v0.1.0** | Site criado, configurado e publicado no GitHub Pages |
+
+O detalhe de cada versão está no [CHANGELOG.md](CHANGELOG.md).
+
 ## Como contribuir
 
 A forma de trabalhar (ramos, commits, pull requests e releases) está em [CONTRIBUTING.md](CONTRIBUTING.md).
