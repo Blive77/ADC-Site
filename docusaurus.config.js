@@ -30,10 +30,13 @@ const config = {
   onBrokenLinks: 'throw',
   onBrokenAnchors: 'throw',
   markdown: {
+    // Permite desenhar diagramas com blocos de código ```mermaid.
+    mermaid: true,
     hooks: {
       onBrokenMarkdownLinks: 'throw',
     },
   },
+  themes: ['@docusaurus/theme-mermaid'],
 
   // O site está todo em português de Portugal.
   i18n: {
@@ -146,6 +149,9 @@ const config = {
           },
         ],
         copyright: `Copyright © ${new Date().getFullYear()} Trabalho de Grupo UAlg — Ambientes de Desenvolvimento Colaborativo. Feito com Docusaurus.`,
+      },
+      mermaid: {
+        theme: {light: 'neutral', dark: 'dark'},
       },
       prism: {
         theme: prismThemes.github,
