@@ -1,0 +1,16 @@
+# Autores do blog. Cada artigo indica os seus autores pela chave (fabio, ricardo).
+fabio:
+  name: Fabio
+  title: Equipa do projeto
+  url: https://github.com/blive77
+  image_url: https://github.com/blive77.png
+  socials:
+    github: blive77
+
+ricardo:
+  name: Ricardo
+  title: Equipa do projeto
+  url: https://github.com/CabritaXgamer
+  image_url: https://github.com/CabritaXgamer.png
+  socials:
+    github: CabritaXgamer
