@@ -99,6 +99,12 @@ const roas = 18200 / 2000;             // 9,1
 
 O objetivo era vender 500 cabazes: foram vendidos 520. Cada euro em anúncios trouxe 9,10 € de vendas.
 
+:::tip Faça as contas com os seus números
+
+A [calculadora de métricas](/calculadora) faz estas contas sozinha: escreva os valores da sua campanha e veja o resultado.
+
+:::
+
 :::note Qual é a métrica mais importante?
 
 A que corresponde ao objetivo. Numa campanha de notoriedade olha-se para as impressões e o CPM; numa de conversão, para o CPA e o ROI.
