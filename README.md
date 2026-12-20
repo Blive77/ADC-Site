@@ -13,9 +13,11 @@ O tema é o mesmo da aplicação desenvolvida no TP2, o [Gestor de Campanhas](ht
 
 | Secção | Conteúdo |
 |---|---|
-| Página inicial | Apresentação do tema e ligação para o guia |
-| Guia | Como se planeia, lança e mede uma campanha de marketing |
-| Blog | Artigos sobre o tema |
+| Página inicial | As três etapas de uma campanha e a ligação para a aplicação do TP2 |
+| Guia | Como se planeia, lança e mede uma campanha de marketing, com glossário |
+| Calculadora | Calcula o CTR, o CPC, o CPM, a taxa de conversão, o CPA, o ROI e o ROAS |
+| Blog | Artigos sobre o tema, incluindo um estudo de caso |
+| Sobre nós | A equipa e a forma como o site foi feito |
 
 ## Correr o site no computador
 
@@ -58,7 +60,8 @@ O site é publicado no GitHub Pages pelo GitHub Actions:
 
 | Versão | O que trouxe |
 |---|---|
-| **v0.1.0** | Site criado, configurado e publicado no GitHub Pages |
+| v0.1.0 | Site criado, configurado e publicado no GitHub Pages |
+| **v1.0.0** | Guia completo, calculadora de métricas, blog e página Sobre nós. Versão de entrega |
 
 O detalhe de cada versão está no [CHANGELOG.md](CHANGELOG.md).
 
