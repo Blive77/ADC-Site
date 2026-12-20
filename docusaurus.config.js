@@ -30,10 +30,13 @@ const config = {
   onBrokenLinks: 'throw',
   onBrokenAnchors: 'throw',
   markdown: {
+    // Permite desenhar diagramas com blocos de código ```mermaid.
+    mermaid: true,
     hooks: {
       onBrokenMarkdownLinks: 'throw',
     },
   },
+  themes: ['@docusaurus/theme-mermaid'],
 
   // O site está todo em português de Portugal.
   i18n: {
@@ -111,7 +114,9 @@ const config = {
             position: 'left',
             label: 'Guia',
           },
+          {to: '/calculadora', label: 'Calculadora', position: 'left'},
           {to: '/blog', label: 'Blog', position: 'left'},
+          {to: '/sobre', label: 'Sobre nós', position: 'right'},
           {
             href: repositorio,
             label: 'GitHub',
@@ -129,6 +134,14 @@ const config = {
                 label: 'Começar',
                 to: '/guia/intro',
               },
+              {
+                label: 'Métricas',
+                to: '/guia/executar-e-medir/metricas',
+              },
+              {
+                label: 'Calculadora',
+                to: '/calculadora',
+              },
             ],
           },
           {
@@ -139,13 +152,24 @@ const config = {
                 to: '/blog',
               },
               {
+                label: 'Sobre nós',
+                to: '/sobre',
+              },
+              {
                 label: 'Código do site',
                 href: repositorio,
+              },
+              {
+                label: 'A aplicação no GitHub',
+                href: 'https://github.com/Blive77/ADC-TrabGrupo',
               },
             ],
           },
         ],
         copyright: `Copyright © ${new Date().getFullYear()} Trabalho de Grupo UAlg — Ambientes de Desenvolvimento Colaborativo. Feito com Docusaurus.`,
+      },
+      mermaid: {
+        theme: {light: 'neutral', dark: 'dark'},
       },
       prism: {
         theme: prismThemes.github,
