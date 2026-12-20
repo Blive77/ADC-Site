@@ -1,43 +1,66 @@
-# Website
+# Gestão de Campanhas — o site
 
-This website is built using [Docusaurus](https://docusaurus.io/), a modern static website generator.
+> [!IMPORTANT]
+> O objetivo deste projeto era aprender a usar corretamente o Git e o GitHub para organizar e gerir um projeto em equipa: ramos (Git Flow), issues, milestones, pull requests com revisão e releases. Todo o conteúdo e o código foram escritos com a ajuda de ferramentas de inteligência artificial.
 
-## Installation
+Site sobre gestão de campanhas de marketing, feito com o [Docusaurus](https://docusaurus.io/). É o terceiro trabalho prático (TP3) da unidade curricular de Ambientes de Desenvolvimento Colaborativo, na Universidade do Algarve.
 
-```bash
-npm install
-```
+**Site publicado:** https://blive77.github.io/ADC-Site/
 
-**Note**: feel free to use the package manager of your choice.
+O tema é o mesmo da aplicação desenvolvida no TP2, o [Gestor de Campanhas](https://github.com/Blive77/ADC-TrabGrupo).
 
-## Local Development
+## O que tem o site
 
-```bash
-npm run start
-```
+| Secção | Conteúdo |
+|---|---|
+| Página inicial | Apresentação do tema e ligação para o guia |
+| Guia | Como se planeia, lança e mede uma campanha de marketing |
+| Blog | Artigos sobre o tema |
 
-This command starts a local development server and opens up a browser window. Most changes are reflected live without having to restart the server.
+## Correr o site no computador
 
-## Build
-
-```bash
-npm run build
-```
-
-This command generates static content into the `build` directory and can be served using any static contents hosting service.
-
-## Deployment
-
-Using SSH:
+É preciso o [Node.js](https://nodejs.org/) 20 ou superior.
 
 ```bash
-USE_SSH=true npm run deploy
+npm ci
+npm start
 ```
 
-Not using SSH:
+| Comando | O que faz |
+|---|---|
+| `npm ci` | Instala as dependências, nas versões exatas do `package-lock.json` |
+| `npm start` | Arranca o site em http://localhost:3000/ADC-Site/ e atualiza-o a cada alteração |
+| `npm run build` | Constrói o site final na pasta `build`. Falha se houver uma ligação partida |
+| `npm run serve` | Mostra o site construído pelo `npm run build` |
 
-```bash
-GIT_USER=<Your GitHub username> npm run deploy
+## Estrutura
+
+```text
+docs/                  páginas do guia (Markdown)
+blog/                  artigos do blog, autores e etiquetas
+src/pages/             páginas soltas, como a página inicial
+src/components/        componentes React usados nas páginas
+src/css/custom.css     cores e estilos do site
+static/img/            imagens, logótipo e ícone
+docusaurus.config.js   configuração do site
+sidebars.js            menu lateral do guia
+.github/workflows/     verificação dos pull requests e publicação
 ```
 
-If you are using GitHub Pages for hosting, this command is a convenient way to build the website and push to the `gh-pages` branch.
+## Publicação
+
+O site é publicado no GitHub Pages pelo GitHub Actions:
+
+- em cada **pull request**, o fluxo *Verificar o site* constrói o site e confirma que não há erros;
+- quando o **`main`** recebe uma versão nova, o fluxo *Publicar o site* constrói-o e publica-o.
+
+## Como contribuir
+
+A forma de trabalhar (ramos, commits, pull requests e releases) está em [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Equipa
+
+| Nome | GitHub |
+|---|---|
+| Fabio | [blive77](https://github.com/blive77) |
+| Ricardo | [CabritaXgamer](https://github.com/CabritaXgamer) |
